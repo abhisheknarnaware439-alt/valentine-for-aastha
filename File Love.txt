@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aastha 💖</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffd6e8, #fff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+    animation: fadeIn 2s ease;
+}
+
+h1 {
+    color: #ff4d88;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.question {
+    font-size: 22px;
+    color: #ff2f92;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background: #ff4d88;
+    color: white;
+}
+
+#yesBtn:hover {
+    transform: scale(1.1);
+}
+
+#noBtn {
+    background: #ffd6e8;
+    color: #ff4d88;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ff4d88;
+    display: none;
+}
+
+.heart {
+    position: fixed;
+    color: #ff4d88;
+    animation: float 6s linear infinite;
+    font-size: 18px;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+    <!-- Replace the link below if you want a different instrumental -->
+    <source src="https://www.chosic.com/wp-content/uploads/2021/05/Blue-Sky.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>Hey Aastha 💕</h1>
+
+    <p>
+        It’s been 10 months, and somehow every single day with you still feels new.
+        I don’t just love your smile, your voice, or the way you care —
+        I love everything about you. Literally everything.
+        <br><br>
+        You turned ordinary days into memories, silence into comfort,
+        and my heart into a place that only feels complete with you.
+        <br><br>
+        So today, with all my love, bad jokes, and forever feelings…
+    </p>
+
+    <div class="question">Will you be my Valentine? 💖</div>
+
+    <div class="buttons">
+        <button id="yesBtn">YES 💕</button>
+        <button id="noBtn">No 🙈</button>
+    </div>
+
+    <div id="message">
+        YAYYY!!! 🎉💖  
+        I knew it 😌  
+        I love you forever, Aastha 🌸
+    </div>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const message = document.getElementById("message");
+
+noBtn.addEventListener("mouseover", () => {
+    noBtn.style.position = "absolute";
+    noBtn.style.left = Math.random() * 70 + "%";
+    noBtn.style.top = Math.random() * 70 + "%";
+});
+
+yesBtn.addEventListener("click", () => {
+    message.style.display = "block";
+    for(let i=0;i<30;i++){
+        createHeart();
+    }
+});
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = Math.random() * 3 + 4 + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+</script>
+
+</body>
+</html>
+
